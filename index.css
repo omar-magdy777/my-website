@@ -1,0 +1,29 @@
+body {
+    margin: 0;
+    height: 100vh;
+  background-image: linear-gradient(to right, red , blue);
+    display: flex;
+    box-shadow: 10px 10px 20px  red;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .box {
+    width: 200px;
+    height: 200px;
+    background: rgb(255, 0, 0);
+   border-radius: 20px;
+   background-image: url(images.png);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: 200px 200px;
+    background-repeat: no-repeat;
+    transition: 1s;
+  }
+  .box:hover{
+    background-image: url(887d8ca0e332b3b1362090e844fad4d4.jpg);
+    transition:1s
+  }
+
+  
